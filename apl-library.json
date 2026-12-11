@@ -1,0 +1,20 @@
+{
+  "name": "cloudauthz",
+  "package": "cloudauthz",
+  "version": "1.0.0",
+  "title": "مكتبة cloudauthz للغة APL",
+  "description": "مكتبة cloudauthz للغة APL. كلمات عربية للغة APL تلف حزمة cloudauthz.",
+  "entry": "cloudauthz_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "cloudauthz"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "cloudauthz"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-cloudauthz"
+}

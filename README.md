@@ -1,3 +1,5 @@
+Last updated: 2026-12-11
+
 # مكتبة cloudauthz للغة APL
 
 مكتبة cloudauthz للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `cloudauthz`.
